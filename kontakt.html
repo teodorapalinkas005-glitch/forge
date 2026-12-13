@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontakt | FORGE</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav>
+        <a href="index.html" class="logo">FORGE</a>
+        <div class="nav-links">
+            <a href="index.html">Pocetna</a>
+            <a href="ishrana.html">Ishrana</a>
+            <a href="kontakt.html">Kontakt</a>
+        </div>
+    </nav>
+
+    <main class="content-page">
+        <h1>KONTAKT</h1>
+        <p class="page-intro">
+            Imaš pitanje ili predlog? Pošalji nam poruku.
+        </p>
+
+        <section class="contact-section">
+            <form class="contact-form" action="#" method="post">
+
+                <label for="name">Ime i prezime</label>
+                <input type="text" id="name" name="name"
+                       placeholder="Unesi svoje ime" required>
+
+                <label for="email">Email adresa</label>
+                <input type="email" id="email" name="email"
+                       placeholder="Unesi email adresu" required>
+
+                <label for="subject">Tema poruke</label>
+                <input type="text" id="subject" name="subject"
+                       placeholder="O čemu želiš da razgovaramo?">
+
+                <label for="message">Poruka</label>
+                <textarea id="message" name="message" rows="6"
+                          placeholder="Napiši svoju poruku..." required></textarea>
+
+                <button type="submit">POŠALJI PORUKU</button>
+
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <p>2026 FORGE | Fitness & Nutrition</p>
+    </footer>
+
+</body>
+</html>
